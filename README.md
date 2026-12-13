@@ -40,6 +40,12 @@ The following preprocessing steps are applied:
 
 The model predicts the probability of an image belonging to the PNEUMONIA class and uses a decision threshold to determine the final prediction.
 
+🧠 Trained Model
+
+Download the trained ResNet50 model:
+
+**Download ResNet50 Model** [ResNet50_Model](https://drive.google.com/file/d/1RxINaf1Ekpx8rJ7FQA33a78Z4vh1eDmB/view?usp=sharing)
+
 ## 📊 Model Evaluation
 
 The model is evaluated using the following metrics:
@@ -72,6 +78,19 @@ The application allows users to:
 4. Pass the image to the trained ResNet50 model.
 5. Display the predicted class (NORMAL or PNEUMONIA).
 6. Show prediction probabilities and interactive visualizations.
+
+
+🎥 Project Demo & Explanation
+
+Watch the project presentation and demonstration, including:  
+-Project overview and objectives.  
+-Dataset and preprocessing steps.  
+-Model architecture and training.  
+-Model evaluation and results.  
+-Running the Streamlit application.  
+-Uploading an X-ray image and displaying predictions.  
+
+ **Watch Project Demo** [Project_Demo](https://drive.google.com/file/d/13nIE94rX7vo0KNb5Q76V0qeqwfZQqJBU/view?usp=sharing)
 
 ## 🛠️ Technologies Used
 
